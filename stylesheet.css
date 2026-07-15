@@ -1,0 +1,76 @@
+body{
+    padding: 0%;
+    margin: 0%;   
+    font-family: 'Geist Pixel', sans-serif;
+}
+
+ul {
+    padding: 0%;
+    margin: 0%;
+}
+
+li {
+    padding: 16px;
+    border-bottom: 1px solid black;
+}
+
+li:hover {
+    background-color: rgb(91, 0, 209);
+    text-decoration: underline;
+}
+
+.navlinks {
+    background-color: rgb(111, 0, 255);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.imagebanner {
+    background-image: url(file://truenas/StudentProjects/_StudentProjects/Mirabelle%20Ho/Company%20Website/360_F_442215355_AjiR6ogucq3vPzjFAAEfwbPXYGqYVAap.jpg);
+    padding: 50px 0;
+    background-size: cover;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(255, 101, 229);
+    background-color: black;
+}
+
+
+.introduction {
+    text-align: center;
+    color: rgb(65, 153, 235);
+    font-size: 1.5rem;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+}
+
+
+
+.ourgames {
+    text-align: center;
+    margin: 32px;
+}
+
+@media screen and (min-width: 700px) {
+    ul {
+        text-align: right;
+    }
+
+    li {
+        display: inline-block;
+        border-bottom: 0px;
+        border-left: 1px solid black;
+    }
+
+    .game {
+        width: 33%;
+        display: inline-block;
+        vertical-align: top;
+    }
+}
